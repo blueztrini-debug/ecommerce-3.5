@@ -1,33 +1,33 @@
 [
     {
         "id": 1,
-        "title": "Recusandae in dolorem quisquam quo et",
-        "short_description": "Ipsa nulla sint officia at odio dolor ut. Corrupti iste eos a. Et beatae aut ab corrupti error. Dolor aliquam atque tempora repudiandae quo eius modi.",
-        "full_description": "Qui quia et blanditiis voluptas voluptate veniam facere. Amet aut et quod et ut. Enim aut doloremque provident eligendi. Ut et et excepturi veritatis velit ab. Omnis quia aut nihil debitis labore. Tenetur dicta laboriosam pariatur qui odit rem. Aspernatur voluptas corrupti qui esse qui et. Et et dolorum sunt. Dolor et laboriosam sint voluptatem. Culpa culpa quia saepe voluptatibus illo autem repellendus.",
-        "price": "474.00",
+        "title": "Axe Spray Lavender",
+        "short_description": "Axe Men's Body Spray, Fragrance, Cologne",
+        "full_description": "Smell like you mean it. AXE Blue Lavender Premium Deodorant Body Spray isn\u2019t just a deodorant\u2014it\u2019s your personal hype man in a can. Designed by world-class perfumers, this fine fragrance hits hard with notes of lavender, mint, and amber. Think: a chill, floral breeze wrapped in confidence. With our NEW Patented Spray Tech, you get a more targeted spray and a scent that sticks around long enough to conquer the day. We\u2019re talking 72 hours of straight-up freshness. And yeah, it\u2019s aluminum-free, because your skin deserves better. Want to go full legend mode? Discover other scents from the AXE Fine Fragrance Collection and find a signature scent that drops jaws. This is more than body spray. It\u2019s a vibe. A flex. A statement. So go ahead\u2014spray it and let the scent do the talking. How to Use: Hold the can six inches from your body and spray onto neck and chest. ",
+        "price": "18.00",
         "quantity": 50,
         "image_path": "\/images\/products\/",
-        "image_name": "iphone1-2.jpg",
+        "image_name": "01M4CGAQE155TZC92BSKTRQXCD.jpg",
         "category": "black",
         "classification": "default",
         "status": "active",
         "created_at": "2026-01-20 17:02:12",
-        "updated_at": "2026-01-29 02:10:51"
+        "updated_at": "2026-10-08 01:19:38"
     },
     {
         "id": 2,
-        "title": "Est odit et sed qui rerum",
-        "short_description": "Ut iure praesentium iure esse. Doloribus nihil rerum ut dolores pariatur omnis. Iure consequuntur iusto iusto. Pariatur libero aperiam voluptatibus sint sapiente.",
-        "full_description": "Et repudiandae cupiditate vel molestias autem autem. Voluptates natus quia cumque nobis sunt distinctio. Alias qui dolor et voluptas incidunt quibusdam et. Modi saepe sequi delectus fugiat recusandae. Impedit exercitationem voluptas tenetur facilis recusandae eius suscipit. Harum beatae explicabo qui ratione placeat quod asperiores facilis. Assumenda qui delectus sit nobis explicabo iste.",
-        "price": "451.00",
+        "title": "Dove Men's Spray",
+        "short_description": "Men+Care Clean Comfort Dry Spray Antiperspirant Deodorant",
+        "full_description": "\u2022 Comforting, non-irritating antiperspirant that dries instantly\n\n\u2022 Triple Defense Technology\u2122 for 72-hour sweat and odor protection\n\n\u2022 Made with \u00bc moisturizing cream and infused with vitamin E\n\n\u2022 Long-lasting, clean scent of orange flower, lavender and oakmoss\n\n\u2022 PETA Approved. Globally, Dove does not test on animals\n\n\u2022 Dermatologist tested\nLooking for an antiperspirant that gives you and your skin long-lasting freshness, comfort and sweat and odor protection? It\u2019s time to introduce Dove Men+Care Clean Comfort Dry Spray Antiperspirant to your daily skin care routine. This non-irritating antiperspirant gives your underarms powerful 72-hour odor and sweat protection. And the long-lasting crisp, clean scent of orange flower, lavender and oakmoss leaves you feeling confident and fresh all day.\n\nMade with \u00bc moisturizing cream and infused with vitamin E, the Triple Defense Technology\u2122 powering our moisturizing antiperspirant doesn\u2019t just help reduce underarm wetness and odor \u2013 it also helps retain your skin\u2019s moisture and protects it against dryness.\n\nIt\u2019s all the comfort, care and sweat and odor protection you need, packed into one powerful dry spray. ",
+        "price": "15.00",
         "quantity": 50,
         "image_path": "\/images\/products\/",
-        "image_name": "iphone1-4.jpg",
+        "image_name": "01M4VVHJ4QEQP1PM229B994Z6B.avif",
         "category": "black",
         "classification": "default",
         "status": "active",
         "created_at": "2025-11-17 00:36:35",
-        "updated_at": "2026-01-29 02:10:51"
+        "updated_at": "2026-10-14 00:03:39"
     },
     {
         "id": 3,

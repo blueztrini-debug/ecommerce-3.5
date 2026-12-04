@@ -44,3 +44,11 @@ Route::middleware(['auth'])->group(function () {
 
 
 include('filament-routes.php');
+
+web - Routes.txt
+100%
+Route::prefix('user')->middleware(['auth'])->name('user.')->group(function () {
+    // Subscriptions goes here
+    Route::get('/tiers', [TierController::class, 'index'])->name('tiers.index');
+});
+Displaying web - Routes.txt.

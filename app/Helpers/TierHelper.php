@@ -21,7 +21,7 @@ class TierHelper
     public $max_tier_amount = 0;
     public $max_tier_percent = 0;
     private $user;
-    private $testing = false; //true/false
+    private $testing = true; //true/false
 
 
     /**
@@ -90,7 +90,7 @@ class TierHelper
                 $this->max_tier_percent = $this->calculateNextTierPercent($this->spending, $max_tier->spending_range);
             }
 
-            $total = Order::where('user_id', $this->user->id)
+            $total = $this->user->orders()
                 ->where('payment_status', 'paid')
                 ->get()
                 ->last()
@@ -225,6 +225,6 @@ class TierHelper
      */
     public function hasNextTier()
     {
-        return !empty($this->next_tier) ? true : false;
+        return !empty($this->next_tier);
     }
 }

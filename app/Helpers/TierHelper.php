@@ -60,7 +60,7 @@ class TierHelper
     {
         if ($this->testing) {
             $this->spending_before = 600; // last purchase
-            $this->spending = 2500; // total spending
+            $this->spending = 1200; // total spending
             $this->tier_before = $this->getTier($this->spending - $this->spending_before);
             $this->tier = $this->getTier($this->spending);
             $this->next_tier = $this->getNextTier($this->spending);

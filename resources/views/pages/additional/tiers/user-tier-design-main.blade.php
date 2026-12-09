@@ -97,6 +97,4 @@ user-tier-design-main.blade.php
 
     </div>
 </div>
-Displaying user-tier-design-main.blade.php.<div>
-    <!-- Walk as if you are kissing the Earth with your feet. - Thich Nhat Hanh -->
-</div>
+Displaying user-tier-design-main.blade.php.

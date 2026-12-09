@@ -1,4 +1,3 @@
-
 inner-layout-user.blade.php
 100%
 <style>
@@ -169,3 +168,4 @@ inner-layout-user.blade.php
 Displaying inner-layout-user.blade.php.<div>
     <!-- Knowing is not enough; we must apply. Being willing is not enough; we must do. - Leonardo da Vinci -->
 </div>
+

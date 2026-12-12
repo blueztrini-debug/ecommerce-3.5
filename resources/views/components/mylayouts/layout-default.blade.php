@@ -254,7 +254,7 @@
     @isset($hideBanner)
         @empty($hideBanner)
             {{-- START hero --}}
-            <div class="hero-wrap hero-bread" style="background-image: url('{{ asset('template_default/images/bg_6.jpg') }}');">
+            <div class="hero-wrap hero-bread" style="background-image: url('{{ asset('template_default/images/bg_6.jpg') }}');" >
                 <div class="container">
                     <div class="row no-gutters slider-text align-items-center justify-content-center">
                         <div class="col-md-9 ftco-animate text-center">
@@ -271,7 +271,7 @@
         @endempty
     @else
         {{-- START hero --}}
-        <div class="hero-wrap hero-bread" style="background-image: url('{{ asset('template_default/images/bg_6.jpg') }}');">
+        <div class="hero-wrap hero-bread" style="background-image: url('{{ asset('template_default/images/bg_6.jpg') }}');" >
             <div class="container">
                 <div class="row no-gutters slider-text align-items-center justify-content-center">
                     <div class="col-md-9 ftco-animate text-center">

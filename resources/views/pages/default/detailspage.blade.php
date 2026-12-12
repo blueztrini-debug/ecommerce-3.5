@@ -272,175 +272,62 @@
     </section>
 
 
-
-
+@if ($recommended_products && $recommended_products->count() > 0)
     {{-- Recommended Products --}}
     <section class="ftco-section bg-light">
+    </section>
         <div class="container">
             <div class="row justify-content-center mb-3 pb-3">
                 <div class="col-md-12 heading-section text-center ftco-animate">
-                    <h2 class="mb-4">Ralated Products</h2>
-                    <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia</p>
+                    <h2 class="mb-4">Recommended Products</h2>
+                    <p>I am the knight</p>
                 </div>
             </div>
         </div>
         <div class="container">
-            <div class="row">
+    <div class="row justify-content-center">
 
-
-                <div class="col-sm-12 col-md-12 col-lg-3 ftco-animate d-flex fadeInUp ftco-animated">
-                    <div class="product d-flex flex-column">
-                        <a href="#" class="img-prod"><img class="img-fluid"
-                                src="http://localhost:8000/storage/images/products/iphone1-4.jpg" alt="Colorlib Template">
-                            <span class="status">50% Off</span>
-                            <div class="overlay"></div>
-                        </a>
-                        <div class="text py-3 pb-4 px-3">
-                            <div class="d-flex">
-                                <div class="cat">
-                                    <span>gold</span>
+  @foreach ($recommended_products as $recommended_product)
+                                <div class="col-sm-12 col-md-12 col-lg-4 ftco-animate d-flex">
+                                    <div class="product d-flex flex-column">
+                                        <a href="#" class="img-prod"><img class="img-fluid" src="{{ $recommended_product->getImage() }}"
+                                                alt="Colorlib Template">
+                                            <span class="status">50% Off</span>
+                                            <div class="overlay"></div>
+                                        </a>
+                                        <div class="text py-3 pb-4 px-3">
+                                            <div class="d-flex">
+                                                <div class="cat">
+                                                    <span>{{ $recommended_product->category }}</span>
+                                                </div>
+                                                <div class="rating">
+                                                    <p class="text-right mb-0">
+                                                        <a href="#"><span class="ion-ios-star-outline"></span></a>
+                                                        <a href="#"><span class="ion-ios-star-outline"></span></a>
+                                                        <a href="#"><span class="ion-ios-star-outline"></span></a>
+                                                        <a href="#"><span class="ion-ios-star-outline"></span></a>
+                                                        <a href="#"><span class="ion-ios-star-outline"></span></a>
+                                                    </p>
+                                                </div>
+                                            </div>
+                                            <h3><a href="{{ $recommended_product->getLink() }}">{{ $recommended_product->title }}</a></h3>
+                                            <div class="pricing">
+                                                {{-- <p class="price"><span class="mr-2 price-dc">$120.00</span> --}}
+                                                <span class="price-sale">${{ $recommended_product->getPrice() }}</span>
+                                                </p>
+                                            </div>
+                                            <p class="bottom-area d-flex px-3">
+                                                <a href="{{ route('cart.addfromstorepage', ['id' => $recommended_product->id]) }}"
+                                                    class="add-to-cart text-center py-2 mr-1"><span>Add to cart <i
+                                                            class="ion-ios-cart ml-1"></i></span></a>
+                                                <a href="{{ $recommended_product->getLink() }}" class="buy-now text-center py-2">Details<span><i
+                                                            class="ion-ios-information-circle ml-1 ml-1"></i></span></a>
+                                            </p>
+                                        </div>
+                                    </div>
                                 </div>
-                                <div class="rating">
-                                    <p class="text-right mb-0">
-                                        <a href="#"><span class="ion-ios-star-outline"></span></a>
-                                        <a href="#"><span class="ion-ios-star-outline"></span></a>
-                                        <a href="#"><span class="ion-ios-star-outline"></span></a>
-                                        <a href="#"><span class="ion-ios-star-outline"></span></a>
-                                        <a href="#"><span class="ion-ios-star-outline"></span></a>
-                                    </p>
-                                </div>
-                            </div>
-                            <h3><a href="http://localhost:8000/details/1">Iure qui debitis quia autem ut</a></h3>
-                            <div class="pricing">
+                            @endforeach
 
-                                <span class="price-sale">$379.00</span>
-                                <p></p>
-                            </div>
-                            <p class="bottom-area d-flex px-3">
-                                <a href="http://localhost:8000/cart/add/1" class="add-to-cart text-center py-2 mr-1"><span>Add
-                                        to cart <i class="ion-ios-add ml-1"></i></span></a>
-                                <a href="http://localhost:8000/details/1" class="buy-now text-center py-2">Details<span><i
-                                            class="ion-ios-cart ml-1"></i></span></a>
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-
-                <div class="col-sm-12 col-md-12 col-lg-3 ftco-animate d-flex fadeInUp ftco-animated">
-                    <div class="product d-flex flex-column">
-                        <a href="#" class="img-prod"><img class="img-fluid"
-                                src="http://localhost:8000/storage/images/products/iphone1-4.jpg" alt="Colorlib Template">
-                            <span class="status">50% Off</span>
-                            <div class="overlay"></div>
-                        </a>
-                        <div class="text py-3 pb-4 px-3">
-                            <div class="d-flex">
-                                <div class="cat">
-                                    <span>gold</span>
-                                </div>
-                                <div class="rating">
-                                    <p class="text-right mb-0">
-                                        <a href="#"><span class="ion-ios-star-outline"></span></a>
-                                        <a href="#"><span class="ion-ios-star-outline"></span></a>
-                                        <a href="#"><span class="ion-ios-star-outline"></span></a>
-                                        <a href="#"><span class="ion-ios-star-outline"></span></a>
-                                        <a href="#"><span class="ion-ios-star-outline"></span></a>
-                                    </p>
-                                </div>
-                            </div>
-                            <h3><a href="http://localhost:8000/details/1">Iure qui debitis quia autem ut</a></h3>
-                            <div class="pricing">
-
-                                <span class="price-sale">$379.00</span>
-                                <p></p>
-                            </div>
-                            <p class="bottom-area d-flex px-3">
-                                <a href="http://localhost:8000/cart/add/1" class="add-to-cart text-center py-2 mr-1"><span>Add
-                                        to cart <i class="ion-ios-add ml-1"></i></span></a>
-                                <a href="http://localhost:8000/details/1" class="buy-now text-center py-2">Details<span><i
-                                            class="ion-ios-cart ml-1"></i></span></a>
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-
-                <div class="col-sm-12 col-md-12 col-lg-3 ftco-animate d-flex fadeInUp ftco-animated">
-                    <div class="product d-flex flex-column">
-                        <a href="#" class="img-prod"><img class="img-fluid"
-                                src="http://localhost:8000/storage/images/products/iphone1-4.jpg" alt="Colorlib Template">
-                            <span class="status">50% Off</span>
-                            <div class="overlay"></div>
-                        </a>
-                        <div class="text py-3 pb-4 px-3">
-                            <div class="d-flex">
-                                <div class="cat">
-                                    <span>gold</span>
-                                </div>
-                                <div class="rating">
-                                    <p class="text-right mb-0">
-                                        <a href="#"><span class="ion-ios-star-outline"></span></a>
-                                        <a href="#"><span class="ion-ios-star-outline"></span></a>
-                                        <a href="#"><span class="ion-ios-star-outline"></span></a>
-                                        <a href="#"><span class="ion-ios-star-outline"></span></a>
-                                        <a href="#"><span class="ion-ios-star-outline"></span></a>
-                                    </p>
-                                </div>
-                            </div>
-                            <h3><a href="http://localhost:8000/details/1">Iure qui debitis quia autem ut</a></h3>
-                            <div class="pricing">
-
-                                <span class="price-sale">$379.00</span>
-                                <p></p>
-                            </div>
-                            <p class="bottom-area d-flex px-3">
-                                <a href="http://localhost:8000/cart/add/1" class="add-to-cart text-center py-2 mr-1"><span>Add
-                                        to cart <i class="ion-ios-add ml-1"></i></span></a>
-                                <a href="http://localhost:8000/details/1" class="buy-now text-center py-2">Details<span><i
-                                            class="ion-ios-cart ml-1"></i></span></a>
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-sm-12 col-md-12 col-lg-3 ftco-animate d-flex fadeInUp ftco-animated">
-                    <div class="product d-flex flex-column">
-                        <a href="#" class="img-prod"><img class="img-fluid"
-                                src="http://localhost:8000/storage/images/products/iphone1-4.jpg" alt="Colorlib Template">
-                            <span class="status">50% Off</span>
-                            <div class="overlay"></div>
-                        </a>
-                        <div class="text py-3 pb-4 px-3">
-                            <div class="d-flex">
-                                <div class="cat">
-                                    <span>gold</span>
-                                </div>
-                                <div class="rating">
-                                    <p class="text-right mb-0">
-                                        <a href="#"><span class="ion-ios-star-outline"></span></a>
-                                        <a href="#"><span class="ion-ios-star-outline"></span></a>
-                                        <a href="#"><span class="ion-ios-star-outline"></span></a>
-                                        <a href="#"><span class="ion-ios-star-outline"></span></a>
-                                        <a href="#"><span class="ion-ios-star-outline"></span></a>
-                                    </p>
-                                </div>
-                            </div>
-                            <h3><a href="http://localhost:8000/details/1">Iure qui debitis quia autem ut</a></h3>
-                            <div class="pricing">
-
-                                <span class="price-sale">$379.00</span>
-                                <p></p>
-                            </div>
-                            <p class="bottom-area d-flex px-3">
-                                <a href="http://localhost:8000/cart/add/1" class="add-to-cart text-center py-2 mr-1"><span>Add
-                                        to cart <i class="ion-ios-add ml-1"></i></span></a>
-                                <a href="http://localhost:8000/details/1" class="buy-now text-center py-2">Details<span><i
-                                            class="ion-ios-cart ml-1"></i></span></a>
-                            </p>
-                        </div>
-                    </div>
-                </div>
 
 
 
@@ -448,7 +335,7 @@
         </div>
     </section>
     {{-- Recommended Products --}}
-
+@endif
 
 
 </x-mylayouts.layout-default>

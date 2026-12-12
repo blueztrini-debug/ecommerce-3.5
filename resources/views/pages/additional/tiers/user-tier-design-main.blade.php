@@ -1,5 +1,4 @@
-user-tier-design-main.blade.php
-100%
+
 <style>
     .custom-tier-area1 {
         /* Gradient Colors: https://coolors.co/gradients */
@@ -96,4 +95,3 @@ user-tier-design-main.blade.php
 
     </div>
 </div>
-Displaying user-tier-page.blade.php.

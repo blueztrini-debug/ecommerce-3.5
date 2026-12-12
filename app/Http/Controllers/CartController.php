@@ -33,11 +33,13 @@ class CartController extends Controller
             ['user_id' => Auth::id(), 'product_id' => $request->product_id],
             ['quantity' => DB::raw('quantity + ' . $request->quantity), 'updated_at' => now()]
         );
-
-        /**
-         * Store a newly created resource in storage.
-         */
+        $this->flashSuccess('Product added to cart');
+        return redirect()->route('cart.index')->with('message', 'Product added to the cart');
     }
+
+    /**
+     * Store a newly created resource in storage.
+     */
     public function addToCartFromStore(Request $request)
     {
         Cart::updateOrCreate(

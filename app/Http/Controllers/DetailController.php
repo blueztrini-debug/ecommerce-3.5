@@ -16,6 +16,6 @@ class DetailController extends Controller
 
         $data = Product::singleProduct($id)->get()->first();
 
-        return view('pages.testing.detailspage', compact('data'));
+        return view('pages.default.detailspage', compact('data'));
     }
 }

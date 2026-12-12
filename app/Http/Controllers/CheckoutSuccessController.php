@@ -11,9 +11,9 @@ use Illuminate\Support\Facades\Auth;
 
 class CheckoutSuccessController extends Controller
 {
-    use PHPFlasher;
+    use PhpFlasher;
 
-    public function inded($id)
+    public function index($id)
     {
         $stripe_checkout = new StripeCheckoutSuccess();
         $succesful = $stripe_checkout->updateCheckoutOrder($id);

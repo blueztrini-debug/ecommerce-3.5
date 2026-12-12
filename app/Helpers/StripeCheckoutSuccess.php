@@ -60,7 +60,7 @@ class StripeCheckoutSuccess
             $order->payment_status = 'paid';
             $order->save();
 
-            // User::find($user_id)->products()->detach();
+            User::find($user_id)->products()->detach();
 
             return true;
         }

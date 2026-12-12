@@ -46,7 +46,6 @@ Route::middleware(['auth'])->group(function () {
 
 
 include('filament-routes.php');
-include('admin-routes.php');
 
 
 Route::prefix('user')->middleware(['auth'])->name('user.')->group(function () {

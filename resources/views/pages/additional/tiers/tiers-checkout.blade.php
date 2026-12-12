@@ -1,6 +1,3 @@
-
-tiers-checkout.blade.php
-100%
 @if ($tier_helper->isValid())
     <style>
         .tier-checkout .tier-progress {
@@ -91,4 +88,3 @@ https://www.facebook.com/Influenster/posts/were-saying-goodbye-to-impact-scores-
 
     </div>
 @endempty
-Displaying tiers-checkout.blade.php.

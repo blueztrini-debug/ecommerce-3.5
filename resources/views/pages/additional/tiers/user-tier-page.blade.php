@@ -1,5 +1,4 @@
-user-tier-page.blade.php
-100%
+
 <x-mylayouts.layout-default>
     <x-mylayouts.inner-layout-user>
 
@@ -15,4 +14,3 @@ user-tier-page.blade.php
 
     </x-mylayouts.inner-layout-user>
 </x-mylayouts.layout-default>
-Displaying user-tier-page.blade.php.

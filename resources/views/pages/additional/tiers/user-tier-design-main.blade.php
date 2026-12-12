@@ -1,4 +1,3 @@
-
 user-tier-design-main.blade.php
 100%
 <style>
@@ -97,4 +96,4 @@ user-tier-design-main.blade.php
 
     </div>
 </div>
-Displaying user-tier-design-main.blade.php.
+Displaying user-tier-page.blade.php.

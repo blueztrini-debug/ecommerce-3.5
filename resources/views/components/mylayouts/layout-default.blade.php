@@ -1,6 +1,3 @@
-
-inner-layout-user.blade.php
-100%
 <style>
     .user-layout-area2 {
         border-radius: 5px;
@@ -166,4 +163,4 @@ inner-layout-user.blade.php
     </div>
 
 </div>
-Displaying inner-layout-user.blade.php.
+

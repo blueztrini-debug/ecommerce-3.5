@@ -96,7 +96,7 @@ class User extends Authenticatable implements FilamentUser
 
     public function getGroups(): array
     {
-        $group_ids = [1];
+        $group_ids = [$this->tier->id];
 
         return $group_ids;
     }

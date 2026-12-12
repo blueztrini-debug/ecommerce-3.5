@@ -1,4 +1,3 @@
-
 user-tier-page.blade.php
 100%
 <x-mylayouts.layout-default>
@@ -16,6 +15,4 @@ user-tier-page.blade.php
 
     </x-mylayouts.inner-layout-user>
 </x-mylayouts.layout-default>
-Displaying user-tier-page.blade.php.<div>
-    <!-- Walk as if you are kissing the Earth with your feet. - Thich Nhat Hanh -->
-</div>
+Displaying user-tier-page.blade.php.
